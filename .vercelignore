@@ -1,0 +1,6 @@
+uploads/
+artwork/
+.agon-writes/
+.git/
+*.log
+**/__pycache__/

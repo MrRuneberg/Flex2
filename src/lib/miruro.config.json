@@ -1,0 +1,13 @@
+{
+  "mirrors": ["miruro.to", "miruro.cx", "miruro.tv", "miruro.bz", "miruro.moe"],
+  "native": ["sun", "bee", "hop", "ally", "kiwi", "moo", "knob"],
+  "frames": ["nun", "bun", "cog", "telli"],
+  "parent": { "nun": "ally", "bun": "bee", "cog": "moo", "telli": "kiwi" },
+  "hidden": ["ally", "moo", "nun", "telli"],
+  "bases": ["https://s1.keeply.top/", "https://s2.keeply.top/"],
+  "segmentHost": "qx-01.quavex.top",
+  "frameHost": "strm.cx",
+  "ttl": 45000,
+  "cors": false,
+  "fallback": null
+}
